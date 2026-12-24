@@ -38,7 +38,7 @@ Regras completas: [`docs/especificacao.md`](docs/especificacao.md). Métrica: [`
 
 ## Limites
 - O nó Execute Command do n8n exige n8n local; não serve na nuvem gratuita.
-- O workflow do GitHub Actions (`.github/workflows/tests.yml`) foi escrito mas nunca executado.
+- O workflow do GitHub Actions (`.github/workflows/tests.yml`) rodou com sucesso em 16/11/2026.
 - Os fluxos n8n foram testados num n8n 2.47.7 local (200/422/409, lembrete e escalonamento), mas só no Windows e o agendamento de 1 hora não foi esperado de fato (ver [`docs/rodar-n8n.md`](docs/rodar-n8n.md)).
 - Classificação por palavras-chave: simples de defender, mas erra textos que fogem do vocabulário (caem em `indefinido` para triagem manual).
 - Métrica baseada em premissas inventadas.
